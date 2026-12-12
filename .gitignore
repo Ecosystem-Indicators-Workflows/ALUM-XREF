@@ -66,3 +66,4 @@ coverage.xml
 air.toml
 .vscode
 .venv
+.Renviron

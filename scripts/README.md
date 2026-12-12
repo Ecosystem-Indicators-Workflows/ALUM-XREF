@@ -29,7 +29,7 @@ pip freeze > requirements.txt
 And now install from requirements in another computer
 
 ```sh
-pip install -r requirements.txt 
+pip install -r requirements.txt
 ```
 
 ## Execution order and run instructions

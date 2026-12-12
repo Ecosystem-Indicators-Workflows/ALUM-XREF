@@ -4,6 +4,8 @@ TGT_PRE=results/preliminaries/NSWPCT-xref-target.tiff
 TGT_LUL=results/preliminaries/ALUM-xref-target-NSW.tiff
 TGT_COMB=results/preliminaries/NSW-extant-xref-target.tiff
 
+mkdir -p results/preliminaries
+
 gdalinfo $SRC_PRE | grep -E "Size is|Pixel Size|NoData"
 gdalinfo $SCR_LUL | grep -E "Size is|Pixel Size|NoData"
 

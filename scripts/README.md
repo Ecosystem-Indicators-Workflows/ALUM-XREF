@@ -85,11 +85,10 @@ notebook; `csiro/useEncodeID.py` is an example, not a workflow step.
    `results/template-zenodo.json` and `results/template-datapackage.json`, then
    writes the metadata JSON files into `results/output2-NSW-extant/`.
 
-**NSW path caveat:** the shell script writes its aligned rasters under
-`results/preliminaries/`, while `workflow-03-NSW-layer.R` reads
-`results/NSWPCT-xref-target.tiff` and
-`results/ALUM-xref-target-NSW.tiff`. The shell script also leaves its final
-combine step commented out. Reconcile these input/output paths (or place the
-rasters where the R script expects them) before running the NSW R workflow.
+The shell step writes aligned rasters to
+`results/preliminaries/NSWPCT-xref-target.tiff` and
+`results/preliminaries/ALUM-xref-target-NSW.tiff`, which are the inputs read by
+`workflow-03-NSW-layer.R`. The shell script's optional final combine command
+remains commented out; the R workflow performs that combination.
 `metadata-03-NSW-layer.R` checks the final output files against the checksum
 manifest, so refresh that manifest after generating or changing those files.

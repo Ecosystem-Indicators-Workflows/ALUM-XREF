@@ -5,6 +5,6 @@ gisdata_dir <- here::here("data/source-data")
 dir.create(gisdata_dir, recursive = TRUE, showWarnings = FALSE)
 
 zip_file <- here::here(gisdata_dir, basename(data_url))
-download.file(data_url, zip_file)
+curl::curl_download(data_url, zip_file, quiet = FALSE, mode = "wb")
 
 unzip(zipfile = zip_file, exdir = gisdata_dir, overwrite = TRUE)

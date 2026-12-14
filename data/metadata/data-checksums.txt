@@ -55,7 +55,7 @@ c31a73dcc6e997b853202c195b37eee1  results/output1-landuse-overlay/ALUM-xref-targ
 4806bb3485b58351324c54380fca2fda  results/output1-landuse-overlay/ALUM-xref-target.tiff
 1cf06f81adf914347d4854323a377177  results/output1-landuse-overlay/ALUM-xref-target.tiff.aux.xml
 3d1769576692a0a7973d5a56de43a1f6  results/output1-landuse-overlay/IUCN-GET-pixel-lookup.csv
-b898f381f63a577efb737fc6ae3ef859  results/output2-NSW-extant/.zenodo.json
+86f4f50706452c0c7b19236157f467ba  results/output2-NSW-extant/.zenodo.json
 f06d55248e575e1af99f9960d3cc23d2  results/output2-NSW-extant/IUCN-GET-pixel-lookup.csv
 cd63ece1e57aa487396ce8a50fe7377e  results/output2-NSW-extant/LICENSE
 43d7eb456f98c5364ba048e8446aaa14  results/output2-NSW-extant/NSW-extant-EFG-target.clr
@@ -64,7 +64,7 @@ d41d6ce0592aeb4bc87f9170d38337b4  results/output2-NSW-extant/NSW-extant-EFG-targ
 6bc4a5e18c71fe0a45424f65102440a5  results/output2-NSW-extant/NSW-extant-EFG-target.tiff.aux.xml
 82e58910c8ed821d24a95f55e0e1dbdb  results/output2-NSW-extant/NSW-extant-EFG-target.tiff.vat.dbf
 66c5bcd4c53453ffdf15b5edc806ba72  results/output2-NSW-extant/README.qmd
-a37d7594f7ff69fa691a289769b257ac  results/output2-NSW-extant/datapackage.json
+75f5212d3925bde5525147c817d2b5fb  results/output2-NSW-extant/datapackage.json
 4a32631ec684e91f2cf09b7e769a5126  results/preliminaries/ALUM-xref-target-NSW.tiff
 4c765784669c3b786b6ed65bef327d81  results/preliminaries/NSWPCT-xref-target.tiff
 8a5038414d584a292708ef998e305a57  results/template-datapackage.json

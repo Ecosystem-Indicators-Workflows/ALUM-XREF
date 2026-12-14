@@ -1,3 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
 SRC_PRE=data/source-data/EIW-XREF/id24398849/NSWPCT-xref-target.tiff
 SCR_LUL=results/output1-landuse-overlay/ALUM-xref-target.tiff
 TGT_PRE=results/preliminaries/NSWPCT-xref-target.tiff
@@ -29,6 +32,7 @@ read -r X_MIN Y_MIN X_MAX Y_MAX < <(
 )
 
 gdalwarp \
+  -overwrite \
   -t_srs "$TARGET_SRS" \
   -tr "$X_RES" "$Y_RES" \
   -te "$X_MIN" "$Y_MIN" "$X_MAX" "$Y_MAX" \
@@ -38,6 +42,7 @@ gdalwarp \
   "$SCR_LUL" "$TGT_LUL"
 
 gdalwarp \
+  -overwrite \
   -t_srs "$TARGET_SRS" \
   -tr "$X_RES" "$Y_RES" \
   -te "$X_MIN" "$Y_MIN" "$X_MAX" "$Y_MAX" \

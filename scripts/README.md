@@ -37,6 +37,14 @@ pip install -r requirements.txt
 Run commands from the repository root with the repository open as the Positron
 project/workspace. The R scripts use `here` for project-relative paths.
 
+To run the documented ALUM and NSW workflows from a shell, use
+`bash scripts/run-pipeline.sh` from any directory. It requires the project
+`.venv` with the packages in `requirements.txt` plus `ipykernel`, `Rscript`
+with the packages used by the R scripts, GDAL command-line tools, internet
+access, and `ZENODO_TOKEN` in `~/.Renviron`. The runner executes the crosswalk
+notebook without modifying it and refreshes the checksum manifest recursively
+for files under `data/source-data/` and `results/`.
+
 ### ALUM overlay
 
 1. **Download the ALUM source data** by running `source("scripts/source-01-ALUM-data.R")`

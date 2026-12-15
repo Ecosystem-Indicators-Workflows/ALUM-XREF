@@ -35,8 +35,16 @@ zenodo <- ZenodoManager$new(
 
 # this works, but all depositions need to have a valid draft
 ids <- c(
+  # WA = "24207312",
   NSW = "24398850",
   ATEM = "24560204"
+  # TAS = "24034201",
+  # NT = "24462545",
+  # QLD = "24522285",
+  # SA1 = "24603462",
+  # SA2 = "24603390",
+  # VIC = "24660477",
+  # ACT = "25033823"
 )
 for (id in ids) {
   rec <- zenodo$getDepositionById(id)

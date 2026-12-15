@@ -30,8 +30,8 @@ names(output_files) <- c(
 )
 
 
-A <- rast("results/NSWPCT-xref-target.tiff")
-B <- rast("results/ALUM-xref-target-NSW.tiff")
+A <- rast("results/preliminaries/NSWPCT-xref-target.tiff")
+B <- rast("results/preliminaries/ALUM-xref-target-NSW.tiff")
 
 out <- cover(B, A)
 

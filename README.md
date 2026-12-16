@@ -225,5 +225,5 @@ Best-Candidate Spatial Synthesis.” Zenodo.
 
 ![FAIR scores per question](fair/fair-scores.png)
 
-<sub>Updated 2026-11-23 from commit `d61ab04` by `.fair/fair_check.R`. Edit `.fair/fair-checklist.yml`, not this block.</sub>
+<sub>Updated 2026-12-16 from commit `2c08048` by `.fair/fair_check.R`. Edit `.fair/fair-checklist.yml`, not this block.</sub>
 <!-- FAIR:END -->

@@ -1,7 +1,7 @@
 {
   "repository": "Ecosystem-Indicators-Workflows/ALUM-XREF",
-  "commit": "d61ab04",
-  "date": "2026-11-23",
+  "commit": "2c08048",
+  "date": "2026-12-16",
   "checklist": "ARDC FAIR Software Checklist v0.2",
   "ardc_url": "https://fairsoftwarechecklist.net/v0.2?f=21&a=30112&i=21301&r=123",
   "total": 23,
@@ -120,7 +120,7 @@
       "target": 3,
       "max": 3,
       "met": false,
-      "has": "Open formats: txt",
+      "has": "Open formats: txt, json",
       "needs": "No open geospatial formats (GeoTIFF/COG, GeoPackage)"
     },
     {

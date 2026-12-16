@@ -7,6 +7,7 @@
 **/*.quarto_ipynb
 results/*/*
 !results/*/README.qmd
+!results/*/LICENSE
 data/source-data/
 
 
@@ -64,3 +65,6 @@ coverage.xml
 .pytest_cache/
 air.toml
 .vscode
+.venv
+.Renviron
+scripts/README_files/

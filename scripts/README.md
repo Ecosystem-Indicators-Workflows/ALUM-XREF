@@ -50,9 +50,8 @@ for files under `data/source-data/` and `results/`.
 1. **Download the ALUM source data** by running `source("scripts/source-01-ALUM-data.R")`
    in the R console. This downloads and unpacks the ALUM V8 data under
    `data/source-data/`. The script downloads the archive each time it runs.
-2. **Download the crosswalk** by opening `scripts/source-02-NEAP-IUCN-layers.ipynb`,
-   selecting the project `.venv` as its Python kernel, and running the cells in
-   order through the final download cell. The notebook saves
+2. **Download the crosswalk** by executing `scripts/source-02-NEAP-IUCN-layers.ipynb`,
+   selecting the project `.venv` as its Python kernel, and then `jupyter execute scripts/source-02-NEAP-IUCN-layers.ipynb` or running the cells in a jupyter lab session. The notebook saves
    `Crosswalks/ALUM-IUCNGET.xlsx` under `data/source-data/`. Its Python environment
    needs `pyprojroot`, `requests`, and `ipykernel` in addition to the packages
    installed above; install any missing packages with
@@ -100,3 +99,11 @@ The shell step writes aligned rasters to
 remains commented out; the R workflow performs that combination.
 `metadata-03-NSW-layer.R` checks the final output files against the checksum
 manifest, so refresh that manifest after generating or changing those files.
+
+## R dependencies
+
+If you the following error `Error in library(geco) : there is no package called ‘geco’`, start an R session and install the development version of `geco` from GitHub:
+
+```
+pak::pak("Global-Ecosystems-Atlas/geco")
+```
